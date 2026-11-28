@@ -9,11 +9,6 @@ Festival ONES — Hoja de estilos
   box-sizing: border-box;
 }
 
-/* Eliminamos el margen predeterminado del navegador en el cuerpo */
-
-body {
-  margin: 0;
-}
 
 /* Convertimos elementos multimedia en bloques y limitamos su ancho máximo para evitar desbordamientos */
 
@@ -44,13 +39,14 @@ p, figure, blockquote {
 
 :root {
 /* Paleta */
-  --azul-noche: #0B1D33;
+  --azul-noche: #1b2631;
   --turquesa: #17A2A0;
   --turquesa-oscuro: #0E7C7B;
   --coral: #FF6B4A;
   --arena: #F4E4C9;
   --blanco: #FAF7F2;
   --color-error: #C0392B;
+  --z-modal: #0c2436;
 /* Uso */
   --color-texto: var(--azul-noche);
   --color-fondo: var(--blanco);
@@ -201,11 +197,6 @@ section {
 display: grid;
 grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 gap: var(--esp-m);
-}
-
-
-.tarjeta-artista .horario {
-margin-block-start: auto;
 }
 
 .tarjeta-artista {
@@ -422,7 +413,7 @@ grid-row: auto;
 }
 
 .galeria figure:first-child img {
-height: 90%;
+height: 85%;
 }
 
 .entradas-layout {
@@ -495,7 +486,15 @@ transform: translateY(1px);
 
 
 .tabla-scroll {
-  overflow-x: auto;
+  width: 100%;
+  overflow-x: auto; /* Activa el scroll horizontal solo cuando hace falta */
+  -webkit-overflow-scrolling: touch; /* Desplazamiento suave en iOS */
+}
+
+.tabla-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* Fuerza el scroll si el ancho disponible es menor */
 }
 
 a[href^="http"]::after {
@@ -551,17 +550,24 @@ li::marker {
 }
 
 @media (min-width: 56rem) {
-  /* Ajustes a partir de ~896px (por ejemplo, .tarjeta-artista a 140px 1fr) */
   .menu-movil summary {
-    display: flex !important;
+    display: none;
+  }
+  
+  /* Esto anula el ocultamiento interno del navegador cuando el <details> está cerrado */
+  .menu-movil::details-content {
+    content-visibility: visible;
+    display: block;
   }
 
   .menu-movil ul {
     display: flex !important;
     flex-direction: row;
+    align-items: center;
     gap: var(--esp-m);
     margin-block-start: 0;
   }
+
 
   .galeria figure:first-child {
     grid-column: span 2;

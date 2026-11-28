@@ -101,3 +101,14 @@ MÓDULO: Lenguajes de Marcas y Sistemas de Gestión de la Información
   dejé la imagen comentada y la web al ayuntamiento en el main, ya que tampoco tengo muy claro donde meterlo, aun
 
   así lo deje metido al final del index de manera "estética".
+
+
+El menú del header tiene dos cosas cambiadas. En el css le he cambiado el color a uno con un subtono diferente, es decir he cambiado el llamado "--azul-noche" para que sea visible el logo, que al menos en mi pantalla quedaba mal, detalle sin mucha importancia. Pero uno con mas importancia es que me ha tocado meter este código:
+
+  /* Esto anula el ocultamiento interno del navegador cuando el <details> está cerrado */
+  .menu-movil::details-content {
+    content-visibility: visible;
+    display: block;
+  } 
+
+Porque si tu en el modo escritorio, con la pantalla pequeña ocultabas el menú con el summary de menú y luego agrandas la pantalla de vuelta, el menú se quedaba invisible ya que el navegador lo deja "hidden", esto lo evita y cuando haces grande la pantalla se muestra siempre el menú así no hay lio.
