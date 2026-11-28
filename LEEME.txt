@@ -112,3 +112,11 @@ El menú del header tiene dos cosas cambiadas. En el css le he cambiado el color
   } 
 
 Porque si tu en el modo escritorio, con la pantalla pequeña ocultabas el menú con el summary de menú y luego agrandas la pantalla de vuelta, el menú se quedaba invisible ya que el navegador lo deja "hidden", esto lo evita y cuando haces grande la pantalla se muestra siempre el menú así no hay lio.
+
+Modificación en la galería el first-child del 100% al 85% para que no tape las letras.
+
+He encontrado errores en mi móvil que no ocurren en el modo móvil del navegador Chrome, por ejemplo que el tipo date de la tabla contacto tiene un ancho mínimo que solo pasa en mi teléfono no en el pc en modo teléfono . No entiendo bien la razón pero bueno. 
+
+Subí la página al GitHub pages. https://sergioyolo42.github.io/Festival-ONES/index.html
+
+He quitado la limitación del main a la anchura del texto y la pagina se adapta mucho mejor al escritorio, queda mas resultona

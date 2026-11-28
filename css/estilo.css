@@ -143,7 +143,7 @@ a:hover {
 /* ---- 4. Composición ---- */
 
 main {
-  max-width: var(--ancho-texto);
+  margin-top: var(--esp-m);
   margin-inline: auto;
   padding-inline: var(--esp-s);
 }
@@ -649,10 +649,6 @@ li::marker {
 @page {
   size: A4;
   margin: 24mm 19mm 20mm 19mm;
-  @top-left { content: string(modulo); }
-  @top-right { content: string(tema); }
-  @bottom-left { content: string(apartado); }
-  @bottom-right { content: counter(page); }
 }
 .portada { page: portada; }
   @page portada {
