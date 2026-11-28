@@ -486,15 +486,8 @@ transform: translateY(1px);
 
 
 .tabla-scroll {
-  width: 100%;
-  overflow-x: auto; /* Activa el scroll horizontal solo cuando hace falta */
-  -webkit-overflow-scrolling: touch; /* Desplazamiento suave en iOS */
-}
-
-.tabla-scroll table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 600px; /* Fuerza el scroll si el ancho disponible es menor */
+  overflow-x: auto;
+  
 }
 
 a[href^="http"]::after {
@@ -559,7 +552,7 @@ li::marker {
     content-visibility: visible;
     display: block;
   }
-
+  
   .menu-movil ul {
     display: flex !important;
     flex-direction: row;
