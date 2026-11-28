@@ -1,0 +1,103 @@
+PROYECTO: Sitio web Festival ONES (Entrega HTML + CSS Base)
+
+MÓDULO: Lenguajes de Marcas y Sistemas de Gestión de la Información
+
+
+
+========================================================================
+
+1. QUÉ SE HA HECHO
+
+========================================================================
+
+- Estructura HTML5 y Semántica (Temas 1 a 8):
+
+  * Sitio multipágina completo (portada, artistas, horarios, entradas, 
+
+    galería, información, contacto/propuestas y aviso legal) validado en W3C.
+
+  * Uso estricto de etiquetas semánticas (<header>, <nav>, <main>, <section>, 
+
+    <article>, <aside>, <footer>) y jerarquía de encabezados sin saltos de nivel.
+
+  * Tablas de horarios y precios accesibles con <caption>, <thead>, <tbody>, 
+
+    <tfoot> y atributos scope="col" / scope="row".
+
+  * Formularios con etiquetas <label> asociadas por id, agrupación mediante 
+
+    <fieldset>/<legend>, validación nativa HTML y atributos autocomplete.
+
+  * Imágenes optimizadas y adaptables mediante srcset, sizes y <picture>, 
+
+    con textos alternativos descriptivos y carga diferida (loading="lazy").
+
+  * Accesibilidad: enlace de salto al contenido (.salto), marcado de página 
+
+    activa (aria-current="page") y bloques desplegables nativos (<details>).
+
+
+
+- Hoja de estilos CSS Base (Temas 9 a 13):
+
+  * Hoja externa única (css/estilo.css) organizada en bloques comentados.
+
+  * Reinicio moderno (box-sizing: border-box, márgenes a cero y herencia en 
+
+    campos de formulario).
+
+  * Sistema de variables CSS en :root separando paleta cromática y uso 
+
+    funcional, cumpliendo los ratios de contraste WCAG (mínimo 4,5:1).
+
+  * Escala tipográfica armónica en unidades relativas (rem), tamaños fluidos 
+
+    con clamp() y ancho máximo de lectura controlado en caracteres (70ch).
+
+  * Modelo de caja y ritmo vertical automático mediante selectores de 
+
+    hermanos adyacentes (main > * + *, section > * + *).
+
+  * Selectores avanzados, pseudoclases (:focus-visible, :nth-child, 
+
+    :invalid:not(:placeholder-shown)) y pseudoelementos (::after, ::selection, 
+
+    ::marker) sin recurrir a ninguna regla !important.
+
+
+
+
+========================================================================
+
+2. ASPECTOS A TENER EN CUENTA
+
+========================================================================
+
+- Todas las rutas (enlaces, imágenes y hojas de estilo) son relativas, por lo 
+
+  que el sitio funciona correctamente al descomprimirlo en cualquier carpeta 
+
+  o abrirlo mediante Live Server.
+
+- Tanto los documentos HTML como el fichero css/estilo.css pasan los 
+
+  validadores oficiales del W3C sin errores.
+
+- Añadí algunas cosas al css como:
+
+    .cabecera-hero nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+	Para dejar mas bonito el cabecero-hero ya que esto lo tiene el cabecero normal pero no se indica nada 
+	para que lo lleve este tambien y deberia. 
+
+- Tambien en el Index.html deje en el header la imagen porque no tengo muy claro donde tiene que estar, 
+
+  ya que al menos yo no he encontrado nada sobre ello en los pdfs y lo tenia suelto del main y header asi que
+
+  dejé la imagen comentada y la web al ayuntamiento en el main, ya que tampoco tengo muy claro donde meterlo, aun
+
+  así lo deje metido al final del index de manera "estética".

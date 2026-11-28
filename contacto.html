@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Festival ONES · Festival de músicas del Mediterráneo</title>
+    <meta name="description" content="VII edición del Festival ONES. Del 17 al 19 de
+    julio de 2026 en la playa de la Almadraba.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+                <!-- 
+Este html contiene la pagina con el formulario de contacto y preguntas frecuentes,
+asi como a su vez el mapa del festival
+                 --> 
+
+<body>
+    <a href="#contenido" class="volver-arriba" aria-label="Volver al principio">↑</a>
+    <a href="#contenido" class="salto">Saltar al contenido principal</a>
+
+    <header class="cabecera-sitio">
+        <div class="contenedor">
+    <!-- Menu de navegacion --> 
+            <nav aria-label="Principal">
+                <details class="menu-movil">
+                    <summary>Menú</summary>
+                    <ul>
+                        <li><a href="index.html" aria-current="page">
+                            <img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84">
+                        </a></li>
+                        <li><a href="artistas.html" >Artistas</a></li>
+                        <li><a href="horarios.html">Horarios</a></li>
+                        <li><a href="entradas.html">Entradas</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="propuestas.html">Propuestas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </details>
+            </nav>
+        </div>
+    </header>
+<main id="contenido">
+     <div class="contenedor">
+            <section>
+
+        <!-- Formulario de contacto -->
+
+        <h1>Formulario de contacto</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Tus datos</legend>
+                
+                <p>
+                    <label for="nombre">Nombre y apellidos (obligatorio):</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Correo electrónico (obligatorio):</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu consulta</legend>
+
+                <p>
+                    <label for="motivo">Motivo de la consulta:</label>
+                    <select id="motivo" name="motivo" required>
+                        <option value="" disabled selected>-- Selecciona un motivo --</option>
+                        <option value="entradas">Entradas</option>
+                        <option value="horarios">Horarios</option>
+                        <option value="accesibilidad">Accesibilidad</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="fecha-preferida">Día preferido de asistencia:</label>
+                    <input type="date" id="fecha-preferida" name="fecha_preferida">
+                </p>
+
+                <p>
+                    <label for="mensaje">Mensaje (máximo 500 caracteres):</label>
+                    <textarea id="mensaje" name="mensaje" maxlength="500" rows="5" required></textarea>
+                </p>
+            </fieldset>
+
+            <p>
+                <input type="checkbox" id="privacidad" name="privacidad" required>
+                <label for="privacidad">Acepto la política de privacidad (obligatorio)</label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="boletin" name="boletin">
+                <label for="boletin">Deseo recibir el boletín de novedades (opcional)</label>
+            </p>
+
+            <p>
+                <button type="submit">Enviar la consulta</button>
+            </p>
+        </form>
+    </section>
+
+    <!-- Como llegar -->
+
+            <section>
+                <h2>Como llegar</h2>
+                <a href="img/mapa-recinto.svg">
+                <img src="img/mapa-recinto.svg" alt="como llegar">
+                </a>
+            </section>
+
+    <!-- Preguntas frecuentes -->
+
+            <section>
+                <h2>Preguntas frecuentes</h2>
+
+                <details>
+                    <summary>¿Puedo entrar y salir del recinto?</summary>
+                    <p>Sí, pero solo por el acceso sur y solo hasta las 00:30. Te sellarán la mano al salir.</p>
+                </details>
+
+                <details>
+                    <summary>¿Se puede pagar en efectivo?</summary>
+                    <p>No. Dentro del recinto todo se paga con tarjeta o con la pulsera recargable, que puedes cargar en los puntos de recarga o desde la web.</p>
+                </details>
+
+                <details>
+                    <summary>¿Puedo llevar comida?</summary>
+                    <p>Puedes llevar fruta y bocadillos para consumo propio. No se permite entrar con bebidas, latas ni envases de cristal.</p>
+                </details>
+
+                <details>
+                    <summary>¿Y si llueve?</summary>
+                    <p>El festival se celebra igualmente. Solo se suspende un concierto si hay aviso naranja de la AEMET. Los dos escenarios principales están cubiertos.</p>
+                </details>
+
+                <details>
+                    <summary>¿Hay consigna?</summary>
+                    <p>Sí, junto al punto de encuentro. Cuesta 4 € por jornada y cierra una hora después del último concierto.</p>
+                </details>
+
+                <details>
+                    <summary>Se me ha perdido algo, ¿dónde pregunto?</summary>
+                    <p>En el punto de encuentro durante el festival, y después en <a href="mailto:hola@festivalones.example">hola@festivalones.example</a>.</p>
+                </details>
+            </section>
+        </div>            
+    </main>
+
+    <footer class="pie-sitio">
+        <div class="contenedor">  
+            <!-- 1. Nombre de la organización y el CIF -->
+            <p>Festival ONES · Asociación Cultural Mar de Fondo · G-00000000</p>
+
+            <!-- 2. Dirección, correo y teléfono interactivos -->
+            <address>
+                <p>Playa de la Almadraba, Cap de l'Horta</p>
+                <p>
+                    <a href="mailto:hola@festivalones.example">hola@festivalones.example</a> · 
+                    <a href="tel:900123456">900 123 456</a>
+                </p>
+            </address>
+
+                    <!-- 3. Lista con los enlaces legales -->
+            <ul class="pie-legal">
+                <li><a href="#">Aviso legal</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Política de cookies</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+
+
+            <!-- 4. Párrafo con los organizadores -->
+            <p>Organiza la Asociación Cultural Mar de Fondo con el apoyo del Ayuntamiento y la Diputación.</p>
+    </div>    
+</footer>
+</body>
+</html>
